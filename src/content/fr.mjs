@@ -19,8 +19,8 @@ export default {
 
   languages: [
     { name: 'Français', level: 'NATIF' },
-    { name: 'Anglais',  level: 'C1 · PROFESSIONNEL' },
-    { name: 'Danois',   level: 'B1 · INTERMÉDIAIRE' },
+    { name: 'Anglais',  level: 'C1 · TOEIC' },
+    { name: 'Danois',   level: 'B2 · PD3' },
     { name: 'Allemand', level: 'A2' },
   ],
 

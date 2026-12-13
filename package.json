@@ -8,6 +8,6 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.14",
-    "playwright": "^1.60.0"
+    "playwright": "^1.66.0"
   }
 }

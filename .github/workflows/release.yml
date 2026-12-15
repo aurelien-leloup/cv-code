@@ -1,4 +1,4 @@
-name: Build & Release CV
+name: Build, Release & Deploy CV
 
 on:
   push:
@@ -7,6 +7,11 @@ on:
 
 permissions:
   contents: write
+
+# Only one Pages deployment at a time; let an in-progress one finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   release:
@@ -40,3 +45,28 @@ jobs:
             export/CV-Aurelien-Leloup-EN.pdf
             export/CV-Aurelien-Leloup-FR.pdf
           make_latest: true
+
+      - name: Assemble Pages site
+        run: npm run site
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: release
+    runs-on: ubuntu-latest
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

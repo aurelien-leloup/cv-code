@@ -7,7 +7,7 @@ If you're here to read it, grab the PDF:
 - [English](https://github.com/aurelien-leloup/cv-code/releases/latest/download/CV-Aurelien-Leloup-EN.pdf)
 - [Français](https://github.com/aurelien-leloup/cv-code/releases/latest/download/CV-Aurelien-Leloup-FR.pdf)
 
-You can also open it in your browser [here](https://cv.aurelienleloup.fr/) (English) or [here](https://cv.aurelienleloup.fr/fr/) (French).
+You can also open it in your browser [here](https://cv.aleloup.dev/) (English) or [here](https://cv.aleloup.dev/fr/) (French).
 
 ## Why a resume in a repo?
 

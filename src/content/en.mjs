@@ -2,12 +2,12 @@ export default {
   lang: 'en',
   title: 'Aurélien Leloup — Resume',
 
-  eyebrow: 'COPENHAGEN · DENMARK',
-  roleStrong: 'Full-Stack Developer & Cloud Engineer',
-  roleSpan: '· Java · Angular · AWS Certified',
-  summaryBold1: '10 years',
-  summaryText: 'taking products from zero to production across agritech, aviation, telecom, and finance. Fast to get productive in an unfamiliar codebase, domain, or stack. Master\'s in Computer Science & Networking.',
+  roleStrong: 'Senior Software Engineer',
+  roleSpan: 'Java · Angular · AWS Certified',
+  summaryBold1: "I build software end to end,",
+  summaryText: "from the cloud infrastructure to the user interface. Ten years across Java, Node.js, Angular, Vue and Svelte, often joining projects under way and delivering within the first weeks. AWS Certified Solutions Architect: I design and deploy the infrastructure my code runs on, and I've taught cloud computing to graduate students.",
 
+  location: 'Copenhagen, Denmark',
   phone: '+45 71 53 41 89',
 
   sContact: 'Contact',
@@ -39,17 +39,13 @@ export default {
   ],
 
   experienceTitle: 'Professional experience',
-  experienceMeta: '2016 → TODAY',
-  currentBadge: 'CURRENT',
 
   jobs: [
     {
       flagship: true,
-      period: '2025 →',
-      periodLine2: 'PRESENT',
+      period: '2025 — Present',
       total: 'ongoing',
       company: 'Keylane',
-      isCurrent: true,
       jobTitle: 'Software Engineer - Payments & Money Movement',
       contractType: 'Permanent',
       desc: "Back-end engineer on the MoneyFlow team of Plexus, Keylane's pension administration platform. We own every money movement in the system. Built the Norwegian trading flow end-to-end, enabling Plexus to expand into its third market after the Netherlands and Denmark. Also led the integration of KID numbers into the Norwegian premium-intake pipeline, the reference enabling reconciliation between incoming payments and member accounts. Working in a financial-grade quality environment: full auditability, strict transactional integrity, regulatory reporting.",

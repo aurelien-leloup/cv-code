@@ -25,14 +25,10 @@ function list(partial, items, tokenFn) {
   return items.map(item => sub(partial, tokenFn(item))).join('\n');
 }
 
-function jobTokens(j, currentBadge) {
-  const when = j.periodLine2
-    ? `<span style="color:rgb(241,196,15);font-weight:600;font-size:9px">${e(j.period)}</span><br/><span style="color:rgb(241,196,15);font-weight:600;font-size:9px">${e(j.periodLine2)}</span><span class="total" style="color:rgb(138,138,138);font-weight:400;font-size:9px">${e(j.total)}</span>`
-    : `<span style="color:rgb(241,196,15);font-weight:600;font-size:9px">${e(j.period)}</span><span class="total" style="color:rgb(138,138,138);font-weight:400;font-size:9px">${e(j.total)}</span>`;
+function jobTokens(j) {
+  const when = `<span style="color:rgb(241,196,15);font-weight:600;font-size:9px">${e(j.period)}</span><span class="total" style="color:rgb(138,138,138);font-weight:400;font-size:9px">${e(j.total)}</span>`;
 
-  const company = j.isCurrent
-    ? `<span class="company" style="color:rgb(26,26,26);font-weight:700;font-size:13px">${e(j.company)} <span class="now" style="background:rgb(241,196,15);color:rgb(26,26,26);font-weight:700;font-size:8px">${e(currentBadge)}</span></span>`
-    : `<span class="company" style="color:rgb(26,26,26);font-weight:700;font-size:13px">${e(j.company)}</span>`;
+  const company = `<span class="company" style="color:rgb(26,26,26);font-weight:700;font-size:13px">${e(j.company)}</span>`;
 
   return {
     JOB_CLASS:     j.flagship ? 'job flagship' : 'job',
@@ -51,12 +47,12 @@ function buildTokens(c) {
   return {
     LANG:                c.lang,
     TITLE:               e(c.title),
-    EYEBROW:             e(c.eyebrow),
     ROLE_STRONG:         e(c.roleStrong),
     ROLE_SPAN:           e(c.roleSpan),
     SUMMARY_BOLD1:       e(c.summaryBold1),
     SUMMARY_TEXT:        e(c.summaryText),
     STAT_LBL:            e(c.statLbl),
+    LOCATION:            e(c.location),
     PHONE:               e(c.phone),
     S_CONTACT:           e(c.sContact),
     S_SKILLS:            e(c.sSkills),
@@ -69,8 +65,7 @@ function buildTokens(c) {
     S_INVOLVEMENT:       e(c.sInvolvement),
     INVOLVEMENT_LIST:    list(tEduItem, c.involvement, eduTokens),
     EXPERIENCE_TITLE:    e(c.experienceTitle),
-    EXPERIENCE_META:     e(c.experienceMeta),
-    JOBS_LIST:           list(tJob, c.jobs, j => jobTokens(j, c.currentBadge)),
+    JOBS_LIST:           list(tJob, c.jobs, jobTokens),
   };
 }
 

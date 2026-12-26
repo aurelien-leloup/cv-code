@@ -2,12 +2,12 @@ export default {
   lang: 'fr',
   title: 'Aurélien Leloup — CV',
 
-  eyebrow: 'COPENHAGUE · DANEMARK',
-  roleStrong: 'Ingénieur Full-Stack & Cloud',
-  roleSpan: '· Java · Angular · Certifié AWS',
-  summaryBold1: '10 ans',
-  summaryText: "à mener des produits de zéro à la production — agritech, aviation, télécoms et finance. Rapidement opérationnel sur une codebase, un domaine ou une stack inconnus. Diplôme d'ingénieur en informatique et réseaux.",
+  roleStrong: 'Ingénieur Logiciel Senior',
+  roleSpan: 'Java · Angular · Certifié AWS',
+  summaryBold1: "Je conçois et développe des logiciels de bout en bout,",
+  summaryText: "de l'infrastructure cloud à l'interface utilisateur. Dix ans d'expérience en Java, Node.js, Angular, Vue et Svelte, souvent sur des projets déjà lancés, avec des livraisons dès les premières semaines. Certifié AWS Solutions Architect : je conçois et déploie l'infrastructure sur laquelle tourne mon code, et j'ai enseigné le cloud computing à des étudiants de Master.",
 
+  location: 'Copenhague, Danemark',
   phone: '+33 6 59 57 24 32',
 
   sContact: 'Contact',
@@ -39,17 +39,13 @@ export default {
   ],
 
   experienceTitle: 'Expérience professionnelle',
-  experienceMeta: "2016 → AUJOURD'HUI",
-  currentBadge: 'ACTUEL',
 
   jobs: [
     {
       flagship: true,
-      period: '2025 →',
-      periodLine2: 'PRÉSENT',
+      period: '2025 — Présent',
       total: 'en cours',
       company: 'Keylane',
-      isCurrent: true,
       jobTitle: 'Ingénieur Logiciel — Paiements & Flux Financiers',
       contractType: 'CDI',
       desc: "Ingénieur back-end dans l'équipe MoneyFlow sur Plexus, la plateforme d'administration de retraites de Keylane. Notre équipe contrôle tous les mouvements financiers du système. Mise en place du flux monétaire norvégien de bout en bout, ouvrant à Plexus son troisième marché après les Pays-Bas et le Danemark. Intégration des numéros KID dans le cycle d'encaissement des primes norvégiennes, la référence permettant la réconciliation des paiements. Niveau de qualité financière : auditabilité complète et intégrité transactionnelle stricte.",

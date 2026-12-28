@@ -170,14 +170,15 @@ aside.sidebar {
   display: flex;
   flex-direction: column;
   gap: 1.4mm;
-  font-size: 7.25pt;
+  font-size: 7pt;
   color: var(--text-dim);
 }
 .contact-list .row {
   display: flex;
   align-items: center;
-  gap: 2.5mm;
+  gap: 2mm;
   line-height: 1.25;
+  white-space: nowrap;
 }
 .contact-list .ico {
   width: 4.5mm;
@@ -347,7 +348,7 @@ main.content > * {
 .timeline {
   display: flex;
   flex-direction: column;
-  gap: 0.8mm;
+  gap: 2.1mm;
   position: relative;
 }
 .job {
@@ -401,7 +402,7 @@ main.content > * {
 .job .head-line {
   display: flex;
   align-items: baseline;
-  gap: 3mm;
+  gap: 2mm;
   flex-wrap: wrap;
 }
 .job .company {
@@ -412,28 +413,33 @@ main.content > * {
   letter-spacing: -0.005em;
 }
 .job .title {
-  font-size: 7.75pt;
   color: var(--text-dim);
-  margin-top: 0.3mm;
-  font-weight: 400;
-  letter-spacing: 0.02em;
 }
-.job .title .dot {
-  color: var(--accent);
-  margin: 0 4px;
-}
-.job .title .role-type {
-  color: var(--text-dim);
-  font-weight: 400;
-}
-.job .desc {
-  font-size: 6.5pt;
-  color: var(--text-dim);
+.job .context {
   line-height: 1.32;
-  margin: 0.2mm 0 0.2mm 0;
-  font-weight: 300;
+  margin: 0.4mm 0 0.9mm;
+}
+.job .tasks {
+  list-style: none;
+  line-height: 1.32;
+  margin: 0.2mm 0;
+  padding: 0;
+}
+.job .tasks li {
+  position: relative;
+  padding-left: 2.5mm;
+}
+.job .tasks li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.4mm;
+  width: 1.2mm;
+  height: 0.4mm;
+  background: var(--accent);
 }
 .stack {
+  position: relative; /* keeps PDF text order: tasks, then stack */
   font-size: 6.5pt;
   letter-spacing: 0.04em;
   color: var(--text-muted);

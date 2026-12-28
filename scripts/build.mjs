@@ -35,8 +35,8 @@ function jobTokens(j) {
     WHEN:          when,
     COMPANY:       company,
     JOB_TITLE:     e(j.jobTitle),
-    CONTRACT_TYPE: e(j.contractType),
-    DESC:          e(j.desc),
+    CONTEXT:       e(j.context),
+    TASKS_LIST:    j.tasks.map(t => `<li>${e(t)}</li>`).join('\n      '),
     STACK_BOLD:    e(j.stackBold),
     STACK_REST:    e(j.stackRest),
   };

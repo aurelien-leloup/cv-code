@@ -2,19 +2,23 @@
 
 Hi, I'm Aurélien. This repo is my resume, written as code.
 
-If you're here to read it, grab the PDF:
-
-- [English](https://github.com/aurelien-leloup/cv-code/releases/latest/download/CV-Aurelien-Leloup-EN.pdf)
-- [Français](https://github.com/aurelien-leloup/cv-code/releases/latest/download/CV-Aurelien-Leloup-FR.pdf)
-
-You can also open it in your browser [here](https://cv.aleloup.dev/) (English) or [here](https://cv.aleloup.dev/fr/) (Français).
+If you just want to read it, it's online as a PDF in [English](https://cv.aleloup.dev/) and [French](https://cv.aleloup.dev/fr/).
 
 ## Why a resume in a repo?
 
-Keeping a CV up to date in two languages is tedious. Here the content lives in plain JavaScript files, one per language, and a single HTML template and stylesheet handle the layout. Both versions always share the same design, and a change only has to be made once per language.
+Keeping a CV up to date in two languages is tedious. Here, each language has its own JavaScript file for the text, and both share one HTML template and stylesheet. When I change the layout, I change it once and the two versions stay identical.
 
-Every time I push to `main`, a GitHub Actions workflow renders the page in headless Chromium with Playwright, prints it to PDF, attaches the files to the latest release and publishes them to GitHub Pages. The download links above always point to the newest version.
+When I push to `main`, a GitHub Actions workflow opens the pages in headless Chromium with Playwright, prints them to PDF and publishes them to [cv.aleloup.dev](https://cv.aleloup.dev/) with GitHub Pages.
 
 ## Feel free to borrow
 
-If you like the idea, take a look around and adapt it for your own resume. The text is in `src/content/`, the layout in `src/template.html`, and the build scripts in `scripts/`.
+If you like the idea, adapt it for your own resume. The text is in `src/content/`, the layout in `src/template.html` and `src/styles/cv.css`, and the build scripts in `scripts/`.
+
+To build it locally:
+
+```sh
+npm install
+npm run export
+```
+
+The PDFs end up in `export/`.

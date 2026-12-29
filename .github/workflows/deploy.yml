@@ -1,4 +1,4 @@
-name: Build, Release & Deploy CV
+name: Build & Deploy CV
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 # Only one Pages deployment at a time; let an in-progress one finish.
 concurrency:
@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  release:
+  build:
     runs-on: ubuntu-latest
 
     steps:
@@ -36,16 +36,6 @@ jobs:
       - name: Verify outputs
         run: ls -la export/
 
-      - name: Publish release
-        uses: softprops/action-gh-release@v3
-        with:
-          tag_name: latest
-          name: Latest Resume
-          files: |
-            export/CV-Aurelien-Leloup-EN.pdf
-            export/CV-Aurelien-Leloup-FR.pdf
-          make_latest: true
-
       - name: Assemble Pages site
         run: npm run site
 
@@ -55,7 +45,7 @@ jobs:
           path: _site
 
   deploy:
-    needs: release
+    needs: build
     runs-on: ubuntu-latest
 
     permissions:
